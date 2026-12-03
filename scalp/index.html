@@ -226,6 +226,29 @@ footer .fine{font-size:11px;color:#9b938a;line-height:1.8;margin-top:24px;letter
 .faqsub{margin:28px 0 4px;font-family:'Noto Serif TC',serif;font-size:13px;letter-spacing:2px;color:var(--rose)}
 .faqsub+details{border-top:1px solid var(--line)}
 .ph.hy{margin:22px 0 6px}.ph.hy img{aspect-ratio:4/4.4;object-position:50% 45%}
+.stp{margin-top:22px;background:rgba(255,255,255,.78);border:1px solid #fff;border-radius:18px;padding:16px 16px 18px;box-shadow:0 8px 24px rgba(120,90,70,.06)}
+.stp-tabs{display:grid;grid-template-columns:repeat(3,1fr);gap:6px;background:#F6ECE5;border-radius:30px;padding:4px}
+.stp-tabs button{border:0;background:none;font:inherit;font-size:13px;letter-spacing:1px;color:var(--soft);padding:8px 0;border-radius:24px;cursor:pointer;transition:.25s}
+.stp-tabs button.on{background:#fff;color:var(--rose);box-shadow:0 3px 10px rgba(120,90,70,.12)}
+.stp-body{position:relative;min-height:118px;margin-top:14px}
+.pane{position:absolute;inset:0;opacity:0;transform:translateY(6px);transition:.35s;pointer-events:none}
+.pane.on{opacity:1;transform:none;pointer-events:auto}
+.pane i{font-family:'Cormorant Garamond',serif;font-size:14px;color:var(--champ);letter-spacing:1px}
+.pane b{display:block;font-size:16px;letter-spacing:1.5px;margin:3px 0 6px}
+.pane p{font-size:13.5px;color:var(--soft);line-height:1.8}
+.stp-dots{display:flex;justify-content:center;gap:6px;margin-top:6px}
+.stp-dots span{width:6px;height:6px;border-radius:50%;background:#E2D4C5;transition:.3s}.stp-dots span.on{width:18px;border-radius:4px;background:var(--rose)}
+.cmpx{margin-top:20px;background:#fff;border-radius:18px;padding:16px 18px 8px;box-shadow:0 8px 24px rgba(120,90,70,.06)}
+.seg{position:relative;display:grid;grid-template-columns:1fr 1fr;background:#F6ECE5;border-radius:30px;padding:4px}
+.seg button{position:relative;z-index:1;border:0;background:none;font:inherit;font-size:14px;letter-spacing:2px;color:var(--soft);padding:9px 0;cursor:pointer;transition:color .3s}
+.seg button.on{color:#fff}
+.seg .pill{position:absolute;top:4px;bottom:4px;left:4px;width:calc(50% - 4px);border-radius:24px;background:var(--rose);transition:transform .35s}
+.seg.r .pill{transform:translateX(100%)}
+.cmpt div{display:grid;grid-template-columns:76px 1fr;gap:10px;padding:13px 0;border-bottom:1px solid var(--line);align-items:baseline}
+.cmpt div:last-child{border-bottom:none}
+.cmpt dt{font-size:12.5px;letter-spacing:1.5px;color:var(--rose)}
+.cmpt dd{font-size:13.5px;line-height:1.7;transition:opacity .2s}
+.cmpt dd.f{opacity:0}
 </style>
 </head>
 <body>
@@ -255,7 +278,7 @@ footer .fine{font-size:11px;color:#9b938a;line-height:1.8;margin-top:24px;letter
 </div>
 
 <nav class="chips">
- <a href="#exo">外泌體是什麼</a><a href="#ling">為什麼是靈芝</a><a href="#ingredients">成分</a><a href="#both">兩者結合</a><a href="#scalp">頭皮呵護</a><a href="#face">肌膚呵護</a><a href="#spicule">藻針</a><a href="#hydra">水飛梭</a><a href="#reviews">見證</a><a href="#faq">常見問題</a>
+ <a href="#exo">外泌體是什麼</a><a href="#ling">為什麼是靈芝</a><a href="#ingredients">成分</a><a href="#both">兩者結合</a><a href="#scalp">頭皮呵護</a><a href="#face">肌膚呵護</a><a href="#spicule">藻針</a><a href="#hydra">水飛梭</a><a href="#compare">比較</a><a href="#reviews">見證</a><a href="#faq">常見問題</a>
 </nav>
 
 <section id="exo">
@@ -384,6 +407,15 @@ footer .fine{font-size:11px;color:#9b938a;line-height:1.8;margin-top:24px;letter
  <div class="h2">水飛梭是什麼？</div>
  <div class="lead">水飛梭利用細緻的小氣泡水流搭配溫和吸引，一邊深層清潔毛孔、帶走粉刺油脂與老廢角質，一邊為肌膚補充水分。清潔與保濕一次完成，溫和不刺激。</div>
  <figure class="ph hy"><img src="../img/exo/hydra.jpg" alt="水飛梭意象" loading="lazy"><figcaption><i>Hydra Care</i>小氣泡・深層清潔・補水</figcaption></figure>
+  <div class="stp" id="stp">
+  <div class="stp-tabs" role="tablist"><button class="on" data-i="0">① 清潔</button><button data-i="1">② 吸附</button><button data-i="2">③ 補水</button></div>
+  <div class="stp-body">
+   <div class="pane on"><i>Step 01・Cleanse</i><b>小氣泡溫和清潔</b><p>細緻的小氣泡水流在肌膚表面滾動，軟化毛孔裡的油脂與老廢角質。</p></div>
+   <div class="pane"><i>Step 02・Extract</i><b>溫和吸附帶走</b><p>搭配輕柔的吸引力，把鬆動的粉刺、油脂與髒污從毛孔中帶走。</p></div>
+   <div class="pane"><i>Step 03・Hydrate</i><b>同步補水保濕</b><p>清潔的同時導入保濕精華，做完肌膚清爽又水潤，不乾不緊繃。</p></div>
+  </div>
+  <div class="stp-dots"><span class="on"></span><span></span><span></span></div>
+ </div>
  <div class="fx">
   <div><em>01</em><b>深層清潔</b><span>帶走毛孔裡的油脂、粉刺與髒污。</span></div>
   <div><em>02</em><b>毛孔淨化</b><span>毛孔看起來更乾淨、更細緻。</span></div>
@@ -399,6 +431,23 @@ footer .fine{font-size:11px;color:#9b938a;line-height:1.8;margin-top:24px;letter
   <div class="sc"><i>Home Care</i><b>護理後這樣照顧</b>
    <ol class="hc"><li>加強保濕</li><li>確實防曬</li><li>當天避免濃妝</li><li>避免三溫暖、泡湯等高溫環境</li></ol></div>
  </div>
+</section>
+
+<section id="compare">
+ <div class="eyebrow">Which One?</div>
+ <div class="h2">藻針 vs 水飛梭</div>
+ <div class="lead">不知道該選哪一個？點下面切換看看兩者的差別。</div>
+ <div class="cmpx" id="cmpx">
+  <div class="seg"><button class="on" data-k="0">藻針</button><button data-k="1">水飛梭</button><i class="pill"></i></div>
+  <dl class="cmpt">
+   <div><dt>主要作用</dt><dd data-v="溫和換膚・代謝角質|深層清潔・毛孔淨化">溫和換膚・代謝角質</dd></div>
+   <div><dt>做完感覺</dt><dd data-v="輕微刺刺感，1〜3 天退去|清爽水潤，幾乎沒有恢復期">輕微刺刺感，1〜3 天退去</dd></div>
+   <div><dt>最適合</dt><dd data-v="膚觸粗糙・暗沉・想加強吸收|黑頭粉刺・油光・第一次做臉">膚觸粗糙・暗沉・想加強吸收</dd></div>
+   <div><dt>建議頻率</dt><dd data-v="約 3〜4 週一次|約 3〜4 週一次">約 3〜4 週一次</dd></div>
+   <div><dt>當天上妝</dt><dd data-v="建議隔天再上妝|當天避免濃妝，隔天可正常上妝">建議隔天再上妝</dd></div>
+  </dl>
+ </div>
+ <p class="duo-note">＊實際療程依個人膚況，由美容師評估建議</p>
 </section>
 
 <section class="glow soft" id="reviews">
@@ -454,6 +503,16 @@ footer .fine{font-size:11px;color:#9b938a;line-height:1.8;margin-top:24px;letter
 <script>
 (function(){var c=document.getElementById('cmp');if(!c)return;var r=c.querySelector('input'),t=c.querySelector('.cmp-top'),b=c.querySelector('.cmp-bar');
 function u(){var v=r.value;t.style.clipPath='inset(0 '+(100-v)+'% 0 0)';b.style.left=v+'%';}r.addEventListener('input',u);u();})();
+</script>
+<script>
+(function(){var w=document.getElementById('stp');if(w){var bs=w.querySelectorAll('.stp-tabs button'),ps=w.querySelectorAll('.pane'),ds=w.querySelectorAll('.stp-dots span'),cur=0,t;
+function go(i){cur=i;[bs,ps,ds].forEach(function(l){l.forEach(function(e,j){e.classList.toggle('on',j==i)})});}
+bs.forEach(function(b){b.addEventListener('click',function(){go(+b.dataset.i);clearInterval(t);})});
+t=setInterval(function(){go((cur+1)%3)},3500);}
+var c=document.getElementById('cmpx');if(c){var sg=c.querySelector('.seg'),bb=sg.querySelectorAll('button'),dd=c.querySelectorAll('dd');
+bb.forEach(function(b){b.addEventListener('click',function(){var k=+b.dataset.k;bb.forEach(function(x,j){x.classList.toggle('on',j==k)});sg.classList.toggle('r',k==1);
+dd.forEach(function(d){d.classList.add('f');setTimeout(function(){d.textContent=d.dataset.v.split('|')[k];d.classList.remove('f')},180)})})});}
+})();
 </script>
 </body>
 </html>
