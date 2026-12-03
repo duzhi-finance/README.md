@@ -223,6 +223,8 @@ footer .fine{font-size:11px;color:#9b938a;line-height:1.8;margin-top:24px;letter
 .hc{list-style:none;counter-reset:h;display:grid;grid-template-columns:1fr 1fr;gap:8px}
 .hc li{counter-increment:h;font-size:13px;line-height:1.55;letter-spacing:.5px;background:#FBF7F3;border-radius:12px;padding:10px 12px}
 .hc li:before{content:"0" counter(h);display:block;font-family:'Cormorant Garamond',serif;font-style:italic;font-size:14px;color:var(--champ);margin-bottom:2px}
+.faqsub{margin:28px 0 4px;font-family:'Noto Serif TC',serif;font-size:13px;letter-spacing:2px;color:var(--rose)}
+.faqsub+details{border-top:1px solid var(--line)}
 </style>
 </head>
 <body>
@@ -252,7 +254,7 @@ footer .fine{font-size:11px;color:#9b938a;line-height:1.8;margin-top:24px;letter
 </div>
 
 <nav class="chips">
- <a href="#exo">外泌體是什麼</a><a href="#ling">為什麼是靈芝</a><a href="#both">兩者結合</a><a href="#scalp">頭皮呵護</a><a href="#face">肌膚呵護</a><a href="#spicule">藻針</a><a href="#ingredients">成分</a><a href="#reviews">見證</a><a href="#faq">常見問題</a>
+ <a href="#exo">外泌體是什麼</a><a href="#ling">為什麼是靈芝</a><a href="#ingredients">成分</a><a href="#both">兩者結合</a><a href="#scalp">頭皮呵護</a><a href="#face">肌膚呵護</a><a href="#spicule">藻針</a><a href="#reviews">見證</a><a href="#faq">常見問題</a>
 </nav>
 
 <section id="exo">
@@ -274,6 +276,21 @@ footer .fine{font-size:11px;color:#9b938a;line-height:1.8;margin-top:24px;letter
   <div class="card pc"><div class="th"><img src="../img/exo/oil.jpg" alt="" loading="lazy"></div><div class="tc"><span class="n">02</span><b>三萜類</b><span>靈芝特有的成分之一，常用於舒緩保養。</span></div></div>
   <div class="card pc"><div class="th"><img src="../img/exo/leaf.jpg" alt="" loading="lazy"></div><div class="tc"><span class="n">03</span><b>天然植萃</b><span>來自植物，溫和親膚，適合日常定期保養。</span></div></div>
  </div>
+</section>
+
+<section id="ingredients">
+ <div class="eyebrow">Key Ingredients</div>
+ <div class="h2">核心成分</div>
+ <div class="lead">靈芝外泌體保養，常見的關鍵成分與它們的角色。</div>
+ <dl class="ing">
+  <div><dt>靈芝萃取</dt><dd>珍貴植萃，常用於保濕與舒緩<small>富含多醣體、三萜類等成分</small></dd></div>
+  <div><dt>外泌體</dt><dd>奈米級微小囊泡，細緻親膚<small>像細胞間的小信差，讓保養更好吸收</small></dd></div>
+  <div><dt>多醣體</dt><dd>良好的保水力<small>幫助肌膚與頭皮維持滋潤</small></dd></div>
+  <div><dt>三萜類</dt><dd>靈芝特有成分之一<small>常用於舒緩保養</small></dd></div>
+  <div><dt>適用部位</dt><dd>臉部・頭皮</dd></div>
+  <div><dt>使用方式</dt><dd>由美容師搭配微晶導入，店內療程使用</dd></div>
+ </dl>
+ <p class="duo-note">＊實際成分以產品外包裝標示為準</p>
 </section>
 
 <section class="glow" id="both">
@@ -361,21 +378,6 @@ footer .fine{font-size:11px;color:#9b938a;line-height:1.8;margin-top:24px;letter
  </div>
 </section>
 
-<section id="ingredients">
- <div class="eyebrow">Key Ingredients</div>
- <div class="h2">核心成分</div>
- <div class="lead">靈芝外泌體保養，常見的關鍵成分與它們的角色。</div>
- <dl class="ing">
-  <div><dt>靈芝萃取</dt><dd>珍貴植萃，常用於保濕與舒緩<small>富含多醣體、三萜類等成分</small></dd></div>
-  <div><dt>外泌體</dt><dd>奈米級微小囊泡，細緻親膚<small>像細胞間的小信差，讓保養更好吸收</small></dd></div>
-  <div><dt>多醣體</dt><dd>良好的保水力<small>幫助肌膚與頭皮維持滋潤</small></dd></div>
-  <div><dt>三萜類</dt><dd>靈芝特有成分之一<small>常用於舒緩保養</small></dd></div>
-  <div><dt>適用部位</dt><dd>臉部・頭皮</dd></div>
-  <div><dt>使用方式</dt><dd>由美容師搭配微晶導入，店內療程使用</dd></div>
- </dl>
- <p class="duo-note">＊實際成分以產品外包裝標示為準</p>
-</section>
-
 <section class="glow soft" id="reviews">
  <div class="eyebrow">Real Results</div>
  <div class="h2">顧客見證</div>
@@ -401,11 +403,18 @@ footer .fine{font-size:11px;color:#9b938a;line-height:1.8;margin-top:24px;letter
 <section id="faq">
  <div class="eyebrow">Q &amp; A</div>
  <div class="h2">常見問題</div>
+ <div class="faqsub">外泌體相關</div>
  <details><summary>外泌體是藥嗎？</summary><p>不是。這裡使用的是保養品中的外泌體成分，屬於一般美容保養，不是醫療行為，也不能取代醫療。</p></details>
  <details><summary>靈芝外泌體是從人體來的嗎？</summary><p>不是。靈芝外泌體是從植物「靈芝」萃取而來的植物來源成分。</p></details>
  <details><summary>敏感頭皮可以做嗎？</summary><p>一般頭皮都可以使用。若頭皮有傷口、發炎、或正在接受皮膚治療，請先諮詢醫師，再安排保養。</p></details>
  <details><summary>剪燙染後可以做嗎？</summary><p>可以，染燙後正是頭皮需要照顧的時候。建議與設計師及保養師討論，安排適合的時間。</p></details>
  <details><summary>多久做一次比較好？</summary><p>依每個人頭皮狀況不同，建議到店諮詢，由保養師評估適合的頻率。</p></details>
+ <div class="faqsub">藻針相關</div>
+ <details><summary>藻針會痛嗎？</summary><p>按摩時會有細微的刺刺感，大多數人都能接受。美容師會依你的膚況調整力道與時間。</p></details>
+ <details><summary>做完可以馬上上妝嗎？</summary><p>建議當天先不要上妝，讓肌膚好好休息；隔天膚況穩定後再上妝會比較舒服。</p></details>
+ <details><summary>做完會脫皮嗎？</summary><p>部分人在 2～5 天內會有輕微、細小的脫屑，是角質代謝的過程，不要用手去摳，加強保濕就好。</p></details>
+ <details><summary>藻針多久做一次？</summary><p>依膚況而定，一般建議間隔約 3～4 週，讓肌膚有完整的休息與代謝時間，實際頻率請與美容師討論。</p></details>
+ <details><summary>敏感肌可以做藻針嗎？</summary><p>敏弱肌、正在發炎、有傷口，或近期做過雷射、換膚的人，請先告訴美容師，評估後再決定是否適合。</p></details>
 </section>
 
 <footer>
