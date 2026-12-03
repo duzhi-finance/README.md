@@ -24,7 +24,7 @@ FACE = [
          steps=BASE3 + ["24K 緊緻安瓶微針", "24K 金箔", "黃金面霜撥筋按摩", "EMS 導入", "黃金軟膜"],
          desc="使用 24K 純金金箔能量護理，搭配黃金面霜撥筋循環，緊緻拉提，打造透亮細緻發光肌。",
          fit="乾燥、暗沉、疲憊肌｜想要抗老緊緻的人"),
-    dict(name="木乃伊緊緻術", photo=["photos/mummy.jpg"], time="120 分鐘", was="$4,280", now="$3,800",
+    dict(name="木乃伊緊緻術", photo=["photos/mummy.jpg"], badge="冬日活動", time="120 分鐘", was="$4,280", now="$2,500",
          effect=["緊緻塑顏", "毛孔細緻", "輪廓拉提"],
          steps=BASE3 + ["緊緻安瓶微針", "木乃伊緊緻包覆術", "客製化保養導入"],
          desc="輪廓上提，氣質自然提升。",
@@ -258,7 +258,7 @@ def html():
         ("../img/top2.jpg", "TOP 02", "24K 黃金撥筋課程", "$3,800", "撥筋手技・放鬆臉部・光澤感", "8",
          ["薰衣草熱蒸・喚醒肌膚", "韓式雙效水循環小氣泡", "手清粉刺・毛孔潔淨", "24K 緊緻安瓶・微針導入",
           "24K 金箔能量護理", "黃金面霜・撥筋按摩", "EMS 導入・緊緻提拉", "黃金軟膜・縮水修護"]),
-        ("../img/top3.jpg", "TOP 03", "木乃伊緊緻術課程", "$3,800", "敷貼包覆・輪廓按摩・緊緻感", "6",
+        ("../img/top3.jpg", "TOP 03", "木乃伊緊緻術課程", "$2,500", "敷貼包覆・輪廓按摩・緊緻感", "6",
          ["薰衣草熱蒸", "韓式雙效水循環小氣泡", "手清粉刺・毛孔潔淨", "緊緻安瓶・微針導入", "木乃伊緊緻包覆術", "客製化保養導入"]),
     ]
     tc = "".join(f'''<div class="tc"><img src="{im}" alt=""><div class="b"><div class="rk">{rk}</div><h3>{t}</h3><div class="p">{p}</div>
@@ -290,7 +290,7 @@ def html():
     pages.append(f'''<section class="page zs"><div class="in">
 <div class="eyebrow">Scalp Care</div><h2 class="h2">頭皮養護</h2>
 <div class="course" style="margin-top:4mm">
- <div class="ch"><h3>外泌體養髮<span class="badge">TOP 1</span><span class="badge">冬日活動</span></h3><span class="tm">90 分鐘</span><span class="pr"><s>$3,900</s><b>$2,500</b></span></div>
+ <div class="ch"><h3>外泌體養髮<span class="badge">TOP 1</span></h3><span class="tm">90 分鐘</span><span class="pr"><s>$3,900</s><b>$3,500</b></span></div>
  <div class="info" style="margin-top:3mm"><div class="lab">課程內容</div><ol class="st">
  <li>臉部基礎保養・清潔＋去角質＋精華液導入＋面膜</li><li>頭部 EMS 奈米微晶導入</li><li>頭皮水光槍修護</li><li>頭皮舒壓按摩</li></ol>
  <p class="ds">頭皮養護加上臉部基礎保養，一次照顧頭皮與肌膚。</p>
