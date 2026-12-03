@@ -209,6 +209,20 @@ footer .fine{font-size:11px;color:#9b938a;line-height:1.8;margin-top:24px;letter
 .spk span{font-size:13.5px;line-height:1.75;letter-spacing:.4px}
 .baf.bw figure{aspect-ratio:1/1}.baf.bw img{object-position:50% 50%}
 .ph.skin{margin:22px 0 6px}.ph.skin img{aspect-ratio:4/4.4;object-position:50% 40%}
+.spk2{display:grid;gap:12px;margin-top:22px}
+.sc{position:relative;background:rgba(255,255,255,.78);border:1px solid #fff;border-radius:18px;padding:20px 20px 22px;box-shadow:0 8px 24px rgba(120,90,70,.06);overflow:hidden}
+.sc:after{content:"";position:absolute;right:-30px;top:-30px;width:110px;height:110px;border-radius:50%;background:radial-gradient(circle,rgba(214,186,168,.35),transparent 70%)}
+.sc i{display:block;font-family:'Cormorant Garamond',serif;font-size:15px;color:var(--champ);letter-spacing:1px}
+.sc b{display:block;font-size:16px;letter-spacing:2px;margin:2px 0 12px}
+.sc p{font-size:13.5px;color:var(--soft);line-height:1.8}
+.chips2{display:flex;flex-wrap:wrap;gap:7px}
+.chips2 span{font-size:12.5px;letter-spacing:1px;color:var(--rose);background:#F6ECE5;padding:6px 12px;border-radius:20px}
+.tl{display:flex;align-items:center;gap:10px;margin-top:12px;font-size:12.5px;color:var(--soft);letter-spacing:1px}
+.tl .d{font-family:'Cormorant Garamond',serif;font-size:18px;color:var(--rose);letter-spacing:.5px}
+.tl .bar{display:block;padding:0!important;flex:1;height:2px!important;border-radius:2px;background:linear-gradient(90deg,#C29E86,rgba(194,158,134,.1))}
+.hc{list-style:none;counter-reset:h;display:grid;grid-template-columns:1fr 1fr;gap:8px}
+.hc li{counter-increment:h;font-size:13px;line-height:1.55;letter-spacing:.5px;background:#FBF7F3;border-radius:12px;padding:10px 12px}
+.hc li:before{content:"0" counter(h);display:block;font-family:'Cormorant Garamond',serif;font-style:italic;font-size:14px;color:var(--champ);margin-bottom:2px}
 </style>
 </head>
 <body>
@@ -336,10 +350,14 @@ footer .fine{font-size:11px;color:#9b938a;line-height:1.8;margin-top:24px;letter
   <div><em>03</em><b>幫助吸收</b><span>形成微小通道，讓精華更好被肌膚吸收。</span></div>
   <div><em>04</em><b>膚觸細滑</b><span>粗糙感減少，摸起來更細緻、好上妝。</span></div>
  </div>
- <div class="spk">
-  <div><b>適合</b><span>毛孔粗大、膚觸粗糙｜油光、粉刺困擾｜膚色暗沉｜想讓保養更好吸收的人</span></div>
-  <div><b>做完的感覺</b><span>肌膚可能有輕微刺刺感，屬於正常現象，通常 1～3 天會慢慢退去</span></div>
-  <div><b>護理後</b><span>加強保濕與防曬，幾天內避免去角質、酸類保養與高溫環境</span></div>
+ <div class="spk2">
+  <div class="sc"><i>For You</i><b>適合這樣的你</b>
+   <div class="chips2"><span>毛孔粗大</span><span>膚觸粗糙</span><span>油光・粉刺困擾</span><span>膚色暗沉</span><span>想讓保養更好吸收</span></div></div>
+  <div class="sc"><i>After Care</i><b>做完的感覺</b>
+   <p>肌膚可能有輕微刺刺感，屬於正常現象。</p>
+   <div class="tl"><span class="d">1〜3 天</span><span class="bar"></span><span>慢慢退去</span></div></div>
+  <div class="sc"><i>Home Care</i><b>護理後這樣照顧</b>
+   <ol class="hc"><li>加強保濕</li><li>確實防曬</li><li>暫停去角質與酸類保養</li><li>避免三溫暖、泡湯等高溫環境</li></ol></div>
  </div>
 </section>
 
